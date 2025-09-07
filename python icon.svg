@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <linearGradient id="python-a" gradientUnits="userSpaceOnUse" x1="20.5" y1="3.5" x2="20.5" y2="44.5">
+    <stop offset="0" stop-color="#5A9FD4"></stop>
+    <stop offset="1" stop-color="#306998"></stop>
+  </linearGradient>
+  <path fill="url(#python-a)" d="M23.6 2c-11.5 0-10.8 5-10.8 5v5.2h11v1.5H9.5S2 13.5 2 25s7.5 11.5 7.5 11.5H14v-5.5s-.3-7.5 7.3-7.5h12.7s7.3.1 7.3-7.1V9.2S41.8 2 30.2 2h-6.6zm-6.8 4.3a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8z"></path>
+  <linearGradient id="python-b" gradientUnits="userSpaceOnUse" x1="27.5" y1="3.5" x2="27.5" y2="44.5">
+    <stop offset="0" stop-color="#FFD43B"></stop>
+    <stop offset="1" stop-color="#FFE873"></stop>
+  </linearGradient>
+  <path fill="url(#python-b)" d="M24.4 46c11.5 0 10.8-5 10.8-5v-5.2h-11v-1.5h14.3S46 34.5 46 23s-7.5-11.5-7.5-11.5H34v5.5s.3 7.5-7.3 7.5H14s-7.3-.1-7.3 7.1v7.7S6.2 46 17.8 46h6.6zm6.8-4.3a1.9 1.9 0 1 1 0-3.8 1.9 1.9 0 0 1 0 3.8z"></path>
+</svg>
